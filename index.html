@@ -11,6 +11,33 @@
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 	<link rel="stylesheet" href="assets/css/main.css?v=20260709g" />
+	<style>
+		@media screen and (min-width: 737px) {
+			#banner.major {
+				height: auto;
+				min-height: clamp(30em, 75vh, 50em);
+				max-height: none;
+			}
+		}
+
+		#banner > .inner > .content > p { margin-bottom: 0; }
+
+		.voucher-notice {
+			border-left: 3px solid var(--rnw-accent);
+			margin-top: 1.25rem;
+			padding-left: 1rem;
+		}
+
+		.voucher-notice h2 {
+			font-size: 1.125rem;
+			margin: 0 0 0.25rem;
+		}
+
+		.voucher-notice ul {
+			font-size: 1rem;
+			margin: 0;
+		}
+	</style>
 	<noscript>
 		<link rel="stylesheet" href="assets/css/noscript.css" />
 	</noscript>
@@ -51,6 +78,14 @@
 				<div class="content">
 					<p>아이의 말과 마음이 건강하게 자랄 수 있도록 함께합니다. 뿌리와날개 언어심리발달센터는 언어, 인지, 사회성, 정서 발달에 어려움이 있거나 도움이 필요한 영유아, 아동, 청소년을 대상으로 전문적인 상담과 치료, 부모 상담을 제공합니다. 아이 한 명 한 명의 발달 특성을 존중하며, 가정과 기관이 함께 성장할 수 있도록 돕겠습니다.</p>
 				</div>
+				<section class="voucher-notice" aria-labelledby="voucher-title">
+					<h2 id="voucher-title">바우처 제공기관</h2>
+					<ul>
+						<li>아동청소년심리지원서비스</li>
+						<li>영유아발달지원서비스</li>
+						<li>부모성장을위한심리지원서비스</li>
+					</ul>
+				</section>
 			</div>
 		</section>
 
